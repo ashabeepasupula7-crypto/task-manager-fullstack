@@ -1,0 +1,178 @@
+body{
+font-family: Arial, sans-serif;
+background:#f4f6f9;
+margin:0;
+padding:0;
+display:flex;
+justify-content:center;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+width:95%;
+max-width:900px;
+margin-top:60px;
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* TITLE */
+
+h1{
+text-align:center;
+margin-bottom:30px;
+font-size:32px;
+}
+
+/* INPUT SECTION */
+
+.task-input{
+display:flex;
+gap:15px;
+margin-bottom:25px;
+}
+
+.task-input input{
+flex:1;
+padding:14px;
+font-size:18px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.task-input button{
+padding:14px 22px;
+font-size:16px;
+border:none;
+background:#007bff;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+.task-input button:hover{
+background:#0056b3;
+}
+
+/* SEARCH */
+
+.search-box{
+display:flex;
+gap:10px;
+margin-bottom:25px;
+}
+
+.search-box input{
+flex:1;
+padding:12px;
+font-size:16px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.search-box button{
+padding:10px 15px;
+border:none;
+background:#444;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* TASK LIST */
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px;
+border-bottom:1px solid #eee;
+font-size:18px;
+}
+
+/* BUTTON GROUP */
+
+li div{
+display:flex;
+gap:8px;
+}
+
+/* ACTION BUTTONS */
+
+button{
+padding:6px 12px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.delete-btn{
+background:red;
+color:white;
+}
+
+.delete-btn:hover{
+background:#c40000;
+}
+.filter-box{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+.filter-box button{
+padding:8px 15px;
+border:none;
+background:#28a745;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+.filter-box button:hover{
+background:#1e7e34;
+}
+.task-stats{
+display:flex;
+justify-content:space-between;
+background:#f1f1f1;
+padding:10px;
+border-radius:6px;
+margin-bottom:20px;
+font-weight:bold;
+}
+h3{
+margin-top:25px;
+padding-bottom:5px;
+border-bottom:2px solid #ddd;
+color:#444;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width:600px){
+
+.container{
+padding:20px;
+}
+
+li{
+flex-direction:column;
+align-items:flex-start;
+gap:10px;
+}
+
+li div{
+width:100%;
+justify-content:flex-end;
+}
+
+}
